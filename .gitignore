@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data & artifacts
+data/train/
+data/test/
+data/processed/*.npy
+models/*.pt
+models/*.pth
+outputs/logs/*
+outputs/figures/*
+outputs/predictions/*
+outputs/reports/*
+!outputs/**/.gitkeep
